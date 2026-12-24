@@ -1,0 +1,92 @@
+/* The same badge stays in the top right after the menu controls disappear. */
+#authorCorner{
+  position:absolute;
+  display:flex;
+  align-items:center;
+  --top:max(4.1vh,calc(env(safe-area-inset-top) + 9px));
+  --right:max(3vw,calc(env(safe-area-inset-right) + 9px));
+  top:var(--top);
+  right:var(--right);
+  gap:17px;
+}
+.playing #tools,
+.playing.clear #authorCorner,
+.playing.cinematic #authorCorner{display:none}
+.author-link{
+  --accent:#ffe1a1;
+  display:inline-flex;
+  align-items:center;
+  flex:none;
+  position:relative;
+  gap:9px;
+  padding:0 15px 0 0;
+  height:44px;
+  pointer-events:auto;
+  color:#fff8e3;
+  text-decoration:none;
+  text-shadow:0 1px 3px #001f30;
+  font-size:16px;
+  border-radius:24px;
+  isolation:isolate;
+}
+.author-link:before{
+  content:"";position:absolute;inset:1px 0 1px 2px;z-index:-1;
+  background:linear-gradient(95deg,rgba(8,36,49,.92),rgba(11,47,64,.86));
+  clip-path:polygon(0 50%,20px 0,calc(100% - 12px) 0,100% 50%,calc(100% - 12px) 100%,20px 100%);
+}
+.author-link:after{
+  content:"";position:absolute;inset:1px 0 1px 2px;pointer-events:none;z-index:-1;
+  background:linear-gradient(100deg,#ffe09dc2,#f3db9e87 52%,#ffecbeba);
+  clip-path:polygon(20px 0,calc(100% - 12px) 0,100% 50%,calc(100% - 12px) 100%,20px 100%,20px calc(100% - 1px),calc(100% - 12.6px) calc(100% - 1px),calc(100% - 1.1px) 50%,calc(100% - 12.6px) 1px,20px 1px);
+}
+.author-seal{width:46px;height:46px;color:var(--accent);filter:drop-shadow(0 1px 4px #08202c59);flex:none}
+.author-copy{display:grid;gap:2px;padding-right:4px}
+.author-caption{display:flex;align-items:center;gap:6px;letter-spacing:.22em;font-size:11px;line-height:13px;color:var(--accent);font-weight:600}
+.author-caption:after{content:"";height:1px;flex:1;background:linear-gradient(to right,#f7d897a0,transparent)}
+.author-name{display:flex;align-items:center;gap:9px;line-height:1.06;letter-spacing:.04em;font-family:Georgia,'Times New Roman',serif;font-weight:bold;white-space:nowrap}
+.author-arrow{width:.72em;height:.72em;color:var(--accent)}
+.author-seal,.author-arrow,.seal-field,.author-name,.author-link:before{transition:color .18s,transform .18s,fill .18s,filter .18s}
+.author-link:is(:hover,:focus-visible){--accent:#ffebba}
+.author-link:is(:hover,:focus-visible):before{filter:brightness(1.22)}
+.author-link:is(:hover,:focus-visible) .seal-field{fill:#145568}
+.author-link:is(:hover,:focus-visible) .author-seal{filter:drop-shadow(0 0 6px #ffdb8961)}
+.author-link:is(:hover,:focus-visible) .author-name{color:var(--accent)}
+.author-link:is(:hover,:focus-visible) .author-arrow{transform:translate(1px,-1px)}
+.author-link:focus-visible{outline:2px solid #ffe7a9;outline-offset:3px}
+/* While paused, the link is part of the active dialog. */
+#dialog>.author-link{position:fixed;right:max(3vw,calc(env(safe-area-inset-right) + 9px));top:max(4.1vh,calc(env(safe-area-inset-top) + 9px))}
+@media(max-aspect-ratio:4/5),(max-width:452px){#authorCorner{--top:max(2.4vh,calc(env(safe-area-inset-top) + 9px))}}
+@media(max-width:760px),(max-height:520px){
+  #authorCorner{gap:10px}
+  .author-link{font-size:14px;height:38px;gap:5px;padding-right:10px}
+  .author-seal{width:38px;height:38px}
+  .author-name{gap:6px}
+  .author-caption{display:none}
+  .author-link:before,.author-link:after{inset:2px 0 2px -1px}
+}
+@media(max-width:730px){
+ #authorCorner{gap:8px}
+ #ui.playing #compass{max-width:calc(94vw - 292px)}
+}
+@media(max-width:520px){
+ #ui.playing #compass{max-width:calc(94vw - 240px)}
+ .playing #authorCorner .author-link{font-size:13px;height:35px;gap:3px;padding-right:11px}
+ .playing #authorCorner .author-seal{width:34px;height:34px}
+ .playing #authorCorner .author-arrow{display:none}
+}
+@media(max-width:365px){
+ #authorCorner #settings{padding-inline:9px}
+ #authorCorner #tools{gap:5px}
+ #authorCorner .author-link{gap:3px;font-size:13px}
+ #authorCorner .author-arrow{display:none}
+}
+@media(max-width:1100px){#dialog>.author-link{position:absolute;top:14px;right:68px}}
+@media(max-width:660px){#dialog>.author-link{position:relative;display:flex;width:max-content;top:auto;right:auto;margin:12px auto 0}}
+@media(prefers-reduced-motion:reduce){.author-seal,.author-arrow,.seal-field,.author-name,.author-link:before{transition:none}}
+/* On narrow displays leave the full compass a row of its own. */
+@media(max-width:452px){
+ #ui.playing{--bearing:max(calc(2.4vh + 42px),calc(env(safe-area-inset-top) + 51px))}
+ #ui.playing #compass{top:var(--bearing);max-width:none}
+ #ui.playing #poi{top:calc(var(--bearing) + 40px)}
+ #ui.playing #itinerary{top:calc(var(--bearing) + 70px)}
+}

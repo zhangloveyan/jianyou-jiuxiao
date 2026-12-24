@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+<meta name="theme-color" content="#102f3b">
+<title>剑游九霄 · 云上栖云宗</title>
+<link rel="icon" href="/seal.svg">
+<link rel="preload" href="/opening-qiyun.webp" as="image" fetchpriority="high">
+<link rel="preload" href="/opening-mist.webp" as="image" fetchpriority="high">
+<link rel="preload" href="/fonts/title.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+<canvas id="flight" aria-label="剑游九霄，御剑飞行"></canvas>
+<div id="loading">
+ <div class="opening-art" aria-hidden="true">
+  <div class="plane predawn"></div>
+  <div class="plane dawn"></div>
+  <svg class="plane gilding" viewBox="0 0 1672 941" aria-hidden="true">
+<defs>
+<radialGradient id="sun"><stop stop-color="#fffcdf"/><stop offset=".18" stop-color="#ffe085" stop-opacity=".85"/><stop offset=".52" stop-color="#ffc054" stop-opacity=".34"/><stop offset="1" stop-color="#ffbc43" stop-opacity="0"/></radialGradient>
+<g id="spark"><circle r="15" fill="url(#sun)" opacity=".72"/><path fill="#fffcde" d="M-23 0L-2.9 .82 -1.2 1.86 0 14 1.2 1.86 2.9 .82 23 0 2.9 -.82 1.2 -1.86 0 -14 -1.2 -1.86 -2.9 -.82Z"/></g>
+<clipPath id="sky"><path d="M1020 242V0H1530V245L1437 280 1411 249 1386 253 1345 237 1290 235 1280 212 1270 235 1215 237 1181 255 1153 246 1124 283Z"/></clipPath>
+<path id="roofs" d="M1155 249Q1187 266 1217 241L1345 241Q1377 267 1408 249M1125 285Q1140 300 1185 300L1375 301Q1422 299 1433 285M1002 409Q1034 431 1091 397L1093 395 1236 395Q1272 429 1326 405M1004 416Q1023 446 1168 440Q1298 443 1324 415"/>
+<g id="celestial"><path d="M0 -174V-227M-6 -197L0 -214 6 -197 0 -185Z M-6 -162L0 -179 6 -162 0 -155Z"/><path fill="#ffe695" d="M0 -207L2 -199 0 -192 -2 -199Z M0 -171L2 -163 0 -160 -2 -163Z"/></g>
+<g id="constellation"><path d="M-9 -173H9 M-7 -177H-1M1 -177H7M-5 -181H5" stroke-width="1.6"/><path d="M0 -160V-141M-3 -155L0 -159 3 -155 0 -151Z M15 -165L22 -171 31 -170 39 -174 42 -171 52 -174" stroke-width=".8"/>
+<circle cx="22" cy="-171" r="1.3" fill="#ffebad"/>
+<circle cx="39" cy="-174" r="2" fill="#ffebad"/></g>
+</defs>
+<g clip-path="url(#sky)" class="glory">
+<g transform="translate(1280 271)" stroke="#ffefb8" fill="none" stroke-width="1.2">
+<circle r="191" stroke-width=".85" stroke-dasharray="46 4 4 1 5 2 4 9" opacity=".84"/>
+<circle r="185" stroke-width=".74"/>
+<circle r="182" stroke-width="2.4" opacity=".8" stroke-dasharray=".7 3.27"/>
+<circle r="166" stroke-width="1"/>
+<circle r="161" stroke-width=".8" stroke-dasharray="37 27"/>
+<use href="#celestial" transform="rotate(-72)"/>
+<use href="#celestial" transform="rotate(-48)"/>
+<use href="#celestial" transform="rotate(-24)"/>
+<use href="#celestial" transform="rotate(0)"/>
+<use href="#celestial" transform="rotate(24)"/>
+<use href="#celestial" transform="rotate(48)"/>
+<use href="#celestial" transform="rotate(72)"/>
+<use href="#constellation" transform="rotate(-84)"/>
+<use href="#constellation" transform="rotate(-60)"/>
+<use href="#constellation" transform="rotate(-36)"/>
+<use href="#constellation" transform="rotate(-12)"/>
+<use href="#constellation" transform="rotate(12)"/>
+<use href="#constellation" transform="rotate(36)"/>
+<use href="#constellation" transform="rotate(60)"/>
+<use href="#spark" stroke="none" transform="translate(0 -198) scale(.93)"/>
+</g></g>
+<g class="lights">
+<g fill="none"><use href="#roofs" stroke="#ffb125" stroke-width="6" style="filter:blur(5px)" opacity=".65"/>
+<use href="#roofs" stroke="#fff3b9" stroke-width="1.25"/></g>
+<use href="#spark" transform="translate(1092 394) scale(1.2)"/>
+<use href="#spark" transform="translate(1237 394) scale(1.15)"/>
+<use href="#spark" transform="translate(1005 415) scale(0.82)"/>
+<use href="#spark" transform="translate(1325 410) scale(0.99)"/>
+<use href="#spark" transform="translate(1156 250) scale(0.72)"/>
+<use href="#spark" transform="translate(1406 252) scale(0.61)"/>
+<use href="#spark" transform="translate(1346 241) scale(0.56)"/>
+<use href="#spark" transform="translate(1216 241) scale(0.77)"/>
+<use href="#spark" transform="translate(1283 233) scale(1.6)"/>
+<use href="#spark" transform="translate(1165 391) scale(0.56)"/>
+<use href="#spark" transform="translate(1129 288) scale(0.8)"/>
+<use href="#spark" transform="translate(1432 287) scale(0.89)"/>
+<use href="#spark" transform="translate(1308 313) scale(0.45)"/>
+<use href="#spark" transform="translate(1250 313) scale(0.45)"/>
+<use href="#spark" transform="translate(1046 450) scale(0.43)"/>
+<use href="#spark" transform="translate(1281 449) scale(0.43)"/>
+<use href="#spark" transform="translate(886 204) scale(0.4)"/>
+<use href="#spark" transform="translate(1554 163) scale(0.4)"/>
+<circle cx="875" cy="709" r="30" fill="url(#sun)"/>
+<circle cx="1110" cy="716" r="25" fill="url(#sun)"/>
+<circle cx="1049" cy="626" r="19" fill="url(#sun)"/>
+<circle cx="1215" cy="626" r="18" fill="url(#sun)"/>
+<circle cx="1109" cy="589" r="16" fill="url(#sun)"/>
+<circle cx="1248" cy="555" r="14" fill="url(#sun)"/>
+<circle cx="1278" cy="333" r="19" fill="url(#sun)"/>
+</g></svg>
+  <div class="fog-bank far"></div>
+  <div class="fog-bank near"></div>
+  <div class="plane veil"></div>
+  <svg class="plane stardust" viewBox="0 0 1672 941"><g id="motes"></g></svg>
+  <div class="plane sword-flight">
+   <div class="plane sweep-clip">
+    <svg class="plane sweep-art" viewBox="0 0 1672 941">
+<defs>
+<linearGradient id="stream"><stop stop-color="#4fe7ff" stop-opacity="0"/><stop offset=".22" stop-color="#45cbfc" stop-opacity=".33"/><stop offset=".57" stop-color="#5aefff" stop-opacity=".8"/><stop offset=".85" stop-color="#74fffd"/><stop offset="1" stop-color="#fff4d1"/></linearGradient>
+<linearGradient id="wisp"><stop stop-color="#ffe4a6" stop-opacity="0"/><stop offset=".18" stop-color="#ffe4a6" stop-opacity=".05"/><stop offset=".55" stop-color="#ffe8a6" stop-opacity=".92"/><stop offset=".9" stop-color="#ffecb9"/><stop offset="1" stop-color="#fffdeb"/></linearGradient>
+<linearGradient id="inner"><stop stop-color="#d1faf6" stop-opacity="0"/><stop offset=".18" stop-color="#acffff" stop-opacity=".26"/><stop offset=".58" stop-color="#fffef1" stop-opacity=".95"/><stop offset="1" stop-color="#fffdeb"/></linearGradient>
+<radialGradient id="aqua"><stop stop-color="#fff"/><stop offset=".13" stop-color="#defeff"/><stop offset=".29" stop-color="#afffff" stop-opacity=".95"/><stop offset="1" stop-color="#0ad9fc" stop-opacity="0"/></radialGradient>
+<path id="trail" d="M-35 790C243 529 400 614 653 666C952 727 1133 593 1156 504"/>
+</defs>
+<g fill="none">
+<use href="#trail" stroke="#00678c" stroke-width="20" opacity=".33" style="filter:blur(10px)"/>
+<use href="#trail" stroke="url(#stream)" stroke-width="28" opacity=".62" style="filter:blur(17px)"/>
+<use href="#trail" stroke="url(#stream)" stroke-width="11" style="filter:blur(4px)"/>
+<use href="#trail" stroke="url(#inner)" stroke-width="2.6"/>
+<path stroke="url(#stream)" stroke-width="1.7" d="M-20 731C264 581 378 591 650 662C887 724 1105 618 1156 504"/>
+<path stroke="url(#inner)" stroke-width="1.1" d="M-46 833C278 499 432 641 692 681Q996 729 1149 523"/>
+<path stroke="url(#wisp)" stroke-width="1.25" opacity=".92" d="M-40 792C294 539 451 632 637 680C837 737 1112 642 1155 504"/>
+<path stroke="url(#wisp)" stroke-width="1" opacity=".5" d="M541 633C823 715 1089 668 1156 504"/>
+</g>
+     <g id="embers"></g>
+    </svg>
+   </div>
+   <div class="plane comet">
+    <svg viewBox="-80 -80 160 160">
+<g transform="scale(1.18)">
+<ellipse rx="19" ry="47" opacity=".8" fill="url(#aqua)"/>
+<path stroke="#16878d" stroke-width=".55" fill="#fffefa" d="M0 -34L2.25 -19 3.1 13 -3.1 13 -2.25 -19Z"/>
+<path fill="#64ccdf" d="M0 -30L1.8 -18 2.55 11 0 11Z"/>
+<path d="M0 -9L.8 9 -1 9Z" fill="#fffcd3"/>
+<path d="M0 9L3 13 1 16 1.15 26 2.2 28 0 32 -2.2 28 -1.15 26 -1 16 -3 13Z" stroke="#855532" stroke-width=".46" fill="url(#gold)"/>
+<path d="M0 17V25" stroke="#14595a" stroke-width="1.28"/>
+<g transform="translate(0 13) rotate(-90) scale(.255 .43) translate(-103 -37)"><use href="#wing"/><use href="#wing" transform="translate(0 74) scale(1 -1)"/>
+<path d="M88 37L103 26 128 37 103 48Z" stroke="#fff2c1" stroke-width="1.2" fill="url(#gold)"/>
+<path d="M94 37L103 31 115 37 103 43Z" fill="#13baba"/></g>
+<circle cy="13" r="5.2" fill="url(#sun)" opacity=".6"/>
+</g>
+<g transform="translate(0 -38) rotate(-24)"><use href="#spark" transform="scale(1.48)"/><path fill="#fffff1" d="M-71 0Q-6 1.3 0 2Q3 1.3 71 0Q2 -1.3 0 -2Q-4 -1.3 -71 0Z"/></g>
+    </svg>
+   </div>
+  </div>
+ </div>
+ <section class="headline">
+  <div class="tag"><i></i><span>栖云宗</span><b>◆</b><span>御剑行</span><i></i></div>
+  <h1>剑游九霄<small>云<br>篆</small></h1>
+ </section>
+ <section id="load-gauge" role="progressbar" aria-label="正在加载剑游九霄" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100">
+<svg class="load-sword" viewBox="0 0 650 74" aria-hidden="true">
+<defs>
+<linearGradient id="gold" x2="0" y2="1"><stop stop-color="#e7b15f"/><stop offset=".35" stop-color="#fffbd2"/><stop offset=".5" stop-color="#ffd985"/><stop offset=".78" stop-color="#bf7836"/><stop offset="1" stop-color="#f3c87c"/></linearGradient>
+<linearGradient id="steel" x2="0" y2="1"><stop stop-color="#869da2"/><stop offset=".42" stop-color="#274656"/><stop offset=".53" stop-color="#132f45"/><stop offset="1" stop-color="#526b75"/></linearGradient>
+<linearGradient id="edge" x2="0" y2="1"><stop stop-color="#73fffa"/><stop offset=".26" stop-color="#abfbf7"/><stop offset=".44" stop-color="#fff"/><stop offset=".65" stop-color="#56e2dd"/><stop offset="1" stop-color="#4caebf"/></linearGradient>
+<path id="blade" d="M103 30L148 31.9L596 33 643 37 596 41 148 42.1 103 44Z"/>
+<clipPath id="progress"><rect id="load-fill" x="105" y="0" width="0" height="74"/></clipPath>
+<g id="wing">
+<path d="M91 37C101 27 92 18 77 11Q98 12 108 25Q120 27 133 15Q132 26 115 33L159 36 111 38Z" fill="#0c3747" stroke="url(#gold)" stroke-width="1.25"/>
+<path d="M93 37Q105 29 83 13Q105 25 106 30Q122 28 131 18Q118 31 109 32L109 36Z M82 22Q94 24 92 31Q90 27 82 22Z M124 31L148 28 140 31 139 32Z" fill="url(#gold)"/>
+<path d="M72 20Q79 20 85 25Q93 35 77 31Q84 35 91 33" fill="none" stroke="#f9cf81" stroke-width=".8"/>
+</g>
+</defs>
+<use href="#blade" fill="url(#steel)" stroke="url(#gold)" stroke-width="1.2"/>
+<path d="M111 37H641" stroke="#eabf77" stroke-width=".7"/>
+<g clip-path="url(#progress)"><use href="#blade" fill="#42ffff" opacity=".74" style="filter:blur(6px)"/><use href="#blade" fill="url(#edge)" stroke="#ffdf95" stroke-width="1.3"/><path d="M110 37H643" stroke="ivory" stroke-width="1.3"/></g>
+<g id="edgeGlow" transform="translate(105 37)"><circle r="17" fill="url(#aqua)"/><use href="#spark" transform="scale(1.1 .82)"/></g>
+<path d="M14 33L88 32V42L14 41Z" stroke="#ffd486" fill="#0e3d4b"/>
+<path d="M22 33l8 8m0 -8l-8 8 M29 33l8 8m0 -8l-8 8 M36 33l8 8m0 -8l-8 8 M43 33l8 8m0 -8l-8 8 M50 33l8 8m0 -8l-8 8 M57 33l8 8m0 -8l-8 8 M64 33l8 8m0 -8l-8 8 M71 33l8 8m0 -8l-8 8 M78 33l8 8m0 -8l-8 8" stroke="#ce9a55" stroke-width="1.1" fill="none"/>
+<path d="M3 37L14 29 23 33V41L14 45ZM25 31H28V43H25ZM78 31H82V43H78ZM85 30H91V44H85Z" fill="url(#gold)"/>
+<path d="M7 37L15 33 19 37 15 41Z" fill="#43babb"/>
+<use href="#wing"/><use href="#wing" transform="translate(0 74) scale(1 -1)"/>
+<path d="M88 37L103 25 125 37 103 49Z" stroke="#ffe099" fill="#072938"/>
+<path d="M92 37L103 29 119 37 103 45Z" fill="url(#gold)"/>
+<path d="M96 37L103 31 113 37 103 43Z" fill="#68f2e3"/>
+<circle cx="103" cy="37" r="13" fill="url(#aqua)" opacity=".85"/>
+</svg>
+<div class="load-caption"><span id="load-label" role="status">凝聚灵气</span><b></b><em><span id="load-percent">0</span><small>%</small></em></div></section>
+</div>
+<div id="ui" inert></div>
+<script type="module" src="/src/main.ts"></script>
+</body>
+</html>

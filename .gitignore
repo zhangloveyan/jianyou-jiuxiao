@@ -1,0 +1,39 @@
+# Local dependencies, builds and generated checks
+/node_modules/
+/dist/
+/.work/
+/.vite/
+/coverage/
+/test-results/
+/playwright/
+/playwright-report/
+/.playwright-cli/
+*.log
+*.tsbuildinfo
+
+# Credentials, local configuration and deployment tools
+.env
+.env.*
+*.local
+.dev.vars
+.dev.vars.*
+.npmrc
+.wrangler/
+*.pem
+*.p12
+*.pfx
+*.key
+*.jks
+credentials*.json
+secrets*.json
+
+# Local exports and editor state
+*.zip
+*.7z
+*.blend
+*.blend[0-9]*
+*.psd
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

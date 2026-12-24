@@ -1,2 +1,2 @@
-[Full-Body 3D Human Gait Dataset walking on flat ground](https://doi.org/10.5281/zenodo.12818935)，David Carneros Prado、Luis Cabañero Gómez、Constantin Cosmin Dobrescu、Laura Villa、Yulith V. Altamirano-Flores、Irvin Hussein Lopez-Nava、Jesus Fontecha、Ramon Hervas，许可 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。
+[Full-Body 3D Human Gait Dataset walking on flat ground](https://doi.org/10.5281/zenodo.12818935)，David Carneros Prado、Luis Cabañero Gómez、Constantin Cosmin Dobrescu、Laura Villa、Yulith V. Altamirano-Flores、Irvin Hussein Lopez-Nava、Iván González Díaz、Jesus Fontecha、Ramon Hervas，许可 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。
 《剑游九霄》取 sub_06 的平地行走记录，按脚部接触对齐、取中位数、平滑和调整相位，再适配青岚骨骼与靴型。
